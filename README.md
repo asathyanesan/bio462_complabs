@@ -26,17 +26,18 @@ The restore removes the replaced `lab2_structure/` files and downloads the curre
 `lab2_protein_design/` files; it leaves the other lab folders unchanged. Save any personal changes
 you want to keep from either Lab 2 folder elsewhere first. Instructions to start the Jupyter notebook for this lab are in the <a href="https://github.com/asathyanesan/bio462_complabs/raw/refs/heads/main/lab2_protein_design/Lab2_PreLab_Handout.docx" target="_blank" rel="noopener noreferrer">Pre-lab handout doc</a>. Once the jupyter app has been initiated, open `Lab2_Student.ipynb` in the updated folder in Jupyter and select the ESM3 kernel your instructor announces.
 
-## Lab 3 - one extra step (217 MB dataset)
+## Lab 3: repo refresh
 
-The single-cell dataset is too large for GitHub. After cloning, run once:
+Students who already cloned the full repository should update only the Lab 3 files in their
+existing personal copy. First log into your <a href="https://class.osc.edu" target="_blank" rel="noopener noreferrer">OSC Classroom account</a>. Then, come back to this page and open an <a href="https://class.osc.edu/pun/sys/shell/ssh/pitzer.osc.edu" target="_blank" rel="noopener noreferrer">OSC terminal</a>,
+fetch the latest version, then replace the old Lab 3 folder with the new one:
 
 ```bash
-cd ~/bio462_complabs/lab3_singlecell
-python data/download_dataset.py
+cd "$HOME/osc_classes/BIOLOGICAL_DISCOVERY_DAYTON/materials/bio462_complabs"
+git fetch origin main
+git restore --source=FETCH_HEAD --worktree -- lab3_singlecell
+cd lab3_singlecell
 ```
-
-or run the first notebook cell, which does the same thing. Do this during the pre-class buffer -
-the download takes about a minute on OSC.
 
 ## Lab 2 - environment
 
